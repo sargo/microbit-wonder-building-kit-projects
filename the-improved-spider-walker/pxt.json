@@ -1,0 +1,14 @@
+{
+    "name": "The Improved Spider Walker",
+    "description": "Wonder Building Kit Case 21 with one motor per leg, steered by an ESP32 radio remote",
+    "dependencies": {
+        "core": "*",
+        "radio": "*",
+        "wuKong": "github:elecfreaks/pxt-wukong#v1.4.9"
+    },
+    "files": [
+        "main.ts",
+        "README.md"
+    ],
+    "preferredEditor": "blocksprj"
+}

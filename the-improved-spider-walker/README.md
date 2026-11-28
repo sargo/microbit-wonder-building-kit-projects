@@ -9,10 +9,17 @@ which talks to the micro:bit through MakeCode's built-in radio blocks.
 The original program has a single motor and is controlled with the micro:bit buttons:
 [makecode.microbit.org/91856-89476-97599-02140](https://makecode.microbit.org/91856-89476-97599-02140).
 
+![The Improved Spider Walker with the ESP32 radio remote](spider-walker.jpg)
+
 ## Changes to the original build
 
 - A second motor, so each leg has its own drive.
 - Left leg on motor port **M1** of the Wukong board, right leg on **M2**.
+- Bigger gears at the legs.
+- Longer beams connecting the gears to the legs.
+- Larger legs, so that they do not catch on the longer beams.
+
+The bigger gears, longer beams and larger legs all serve one purpose: longer steps.
 
 ## Controls
 
